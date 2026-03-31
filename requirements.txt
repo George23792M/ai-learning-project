@@ -1,0 +1,8 @@
+requests>=2.31.0
+openai>=1.32.0
+httpx>=0.24.0
+httpcore>=0.17.0
+gradio
+openai-agents
+pypdf
+python-dotenv
